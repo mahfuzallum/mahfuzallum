@@ -1,0 +1,54 @@
+# Regenerates the stats cards and the contribution snake, then publishes them
+# to the `output` branch, which the README reads from. Uses only the
+# workflow's built-in GITHUB_TOKEN: no secrets, no third-party stats service.
+name: profile-stats
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate_stats.py
+      - scripts/svgkit.py
+      - assets/fonts/**
+      - .github/workflows/profile-stats.yml
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render stats cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_stats.py --user "${{ github.repository_owner }}" --out dist
+
+      - name: Render contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#7C93FF&color_dots=#161B22,#3A2A1C,#7A4B22,#E0893A,#FFB547
+            dist/snake-light.svg?color_snake=#3D5FE0&color_dots=#EFEAE0,#F8D9AE,#F1AE5C,#DE7A16,#9C4A08
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+          commit_message: "chore: refresh profile stats"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
