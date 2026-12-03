@@ -93,6 +93,14 @@ BRAND = {
     "git": ("#F05033", "#E0381F"),
     "github": (None, None),
     "telegram": ("#2AABEE", "#1E96D1"),
+    "kotlin": ("#A97BFF", "#7F52FF"),
+    "qt": ("#41CD52", "#2E9E3E"),
+    "fastapi": ("#05B39D", "#009688"),
+    "redis": ("#FF5A4A", "#D82C20"),
+    "docker": ("#4C9BFF", "#1D63ED"),
+    "googlechrome": ("#5B9BFF", "#4285F4"),
+    "android": ("#3DDC84", "#1EA362"),
+    "solana": ("#B277FF", "#9945FF"),
 }
 
 FONTS = {

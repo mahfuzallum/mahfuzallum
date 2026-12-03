@@ -2,16 +2,17 @@
 
 <a href="https://github.com/mahfuzallum">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <img src="./assets/header-light.svg" width="100%" alt="Mahfuz Allum. Web3 Marketing Manager, KOL and Ambassador. Growing Web3 communities, and building the tools behind the work.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" width="100%" alt="Mahfuz Allum. Web3 Marketing Manager, KOL and Ambassador, building social automation tools, Chrome extensions, Telegram bots, Solana research engines and Android and desktop apps.">
   </picture>
 </a>
 
 <div align="center">
 
-<a href="https://t.me/mahfuzallum"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/telegram-dark.svg"><img src="./assets/badges/telegram-light.svg" height="46" alt="Telegram: @mahfuzallum"></picture></a>&nbsp;
-<a href="https://x.com/mahfuzxallum"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/x-dark.svg"><img src="./assets/badges/x-light.svg" height="46" alt="X: @mahfuzxallum"></picture></a>&nbsp;
-<a href="https://github.com/mahfuzallum?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/github-dark.svg"><img src="./assets/badges/github-light.svg" height="46" alt="Follow @mahfuzallum on GitHub"></picture></a>
+<a href="https://x.com/mahfuzxallum"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social/x-dark.svg"><img src="./assets/social/x-light.svg" height="64" alt="X / Twitter: @mahfuzxallum"></picture></a>
+<a href="https://t.me/mahfuzallum"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social/telegram-mahfuzallum-dark.svg"><img src="./assets/social/telegram-mahfuzallum-light.svg" height="64" alt="Telegram: @mahfuzallum"></picture></a>
+<a href="https://t.me/mahfuzxallum"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social/telegram-mahfuzxallum-dark.svg"><img src="./assets/social/telegram-mahfuzxallum-light.svg" height="64" alt="Telegram: @mahfuzxallum"></picture></a>
+<a href="https://github.com/mahfuzallum"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/social/github-dark.svg"><img src="./assets/social/github-light.svg" height="64" alt="GitHub: @mahfuzallum"></picture></a>
 
 </div>
 
@@ -22,11 +23,11 @@
   <img src="./assets/sections/about-light.svg" width="100%" alt="01. About">
 </picture>
 
-I'm **Mahfuz Allum**, a Web3 marketing manager, KOL and ambassador working with Web3 and NFT communities. Alongside the marketing work I build my own tools: **[PostPilot](https://github.com/mahfuzallum/PostPilot)**, a scheduler that publishes to Threads, X and Reddit, and a **[Web3 personal site](https://github.com/mahfuzallum/mahfuzxallum-web3)** on Next.js.
+I'm **Mahfuz Allum**, a Web3 marketing manager, KOL and ambassador working with Web3 and NFT communities. Alongside the marketing work I build the tools behind it: a social media scheduler, Chrome extensions, Telegram bots, Solana research engines, and Android and desktop apps. A few are public on GitHub; many are still private builds.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-  <img src="./assets/about-light.svg" width="100%" alt="A code editor showing mahfuz.ts: role Web3 Marketing Manager, KOL, Ambassador; focus Web3, NFT, community growth; builds PostPilot and a Web3 personal site; stack JavaScript, TypeScript, Node.js, Next.js; reach Telegram @mahfuzallum and X @mahfuzxallum.">
+  <img src="./assets/about-light.svg" width="100%" alt="What I do. Marketing: Web3 marketing and KOL campaigns across X and Telegram. Community: ambassador work and growing Web3 communities. Building: browser extensions, bots and apps.">
 </picture>
 
 <br><br>
@@ -38,7 +39,7 @@ I'm **Mahfuz Allum**, a Web3 marketing manager, KOL and ambassador working with 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="Stack. Languages: JavaScript, TypeScript, Python, HTML5, CSS, MDX. Frontend: React, Next.js, Tailwind CSS, Framer Motion, Astro, Chart.js. Backend and data: Node.js, Express, SQLite, PostgreSQL, Drizzle ORM. Platforms and APIs: Threads API, X API, Reddit API, OpenAI API, Railway, Cloudinary, Git and GitHub.">
+  <img src="./assets/stack-light.svg" width="100%" alt="Stack. Languages: JavaScript, TypeScript, Python, Kotlin, HTML5, CSS. Frontend and apps: React, Next.js, Tailwind CSS, Framer Motion, Jetpack Compose, Qt / PySide6. Backend and data: Node.js, Express, FastAPI, PostgreSQL, SQLite, Redis, Docker. Platforms and APIs: Chrome MV3, Telegram Bots, Solana, X API, Threads API, OpenAI API, Railway.">
 </picture>
 
 <br><br>
@@ -48,26 +49,34 @@ I'm **Mahfuz Allum**, a Web3 marketing manager, KOL and ambassador working with 
   <img src="./assets/sections/projects-light.svg" width="100%" alt="03. Projects">
 </picture>
 
-<a href="https://github.com/mahfuzallum/PostPilot">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/postpilot-dark.svg">
-    <img src="./assets/projects/postpilot-light.svg" width="100%" alt="PostPilot: social media scheduler for Threads, X and Reddit. Exact-time posts or auto slots, a queue row per platform and account, OAuth logins encrypted with AES-256-GCM, AI writing, image-library scoring, calendar and analytics. Node.js, Express, SQLite, Railway.">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/featured-dark.svg">
+  <img src="./assets/projects/featured-light.svg" width="100%" alt="Featured projects, rotating every 9 seconds. PostPilot: social media scheduler for Threads, X and Reddit (Node.js, Express, SQLite, Railway). SolHunter: AI-assisted research engine for new Solana tokens with scam filters, whale analysis, ML scores, GPT second opinion and Telegram alerts (Python, FastAPI, React, PostgreSQL, Redis). Proxy Intelligence: Chrome extension and local agent that collects, health-checks and ranks free public proxies (Chrome MV3, React, TypeScript, FastAPI, SQLite).">
+</picture>
 
-<a href="https://github.com/mahfuzallum/mahfuzxallum-web3">
+<div align="center">
+<sub>
+<a href="https://github.com/mahfuzallum/PostPilot"><b>PostPilot</b></a> (public) &nbsp;·&nbsp;
+<b>SolHunter</b> (private) &nbsp;·&nbsp;
+<b>Proxy Intelligence</b> (private build)
+</sub>
+</div>
+
+<br>
+
+<a href="https://github.com/mahfuzallum?tab=repositories">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/web3-site-dark.svg">
-    <img src="./assets/projects/web3-site-light.svg" width="100%" alt="Web3 Personal Site: premium personal website built with Next.js and Tailwind CSS. Next.js 16, React 19, TypeScript, Tailwind CSS 4, Framer Motion, AI chat, light and dark theme, multi-language UI, charts and Postgres via Drizzle ORM.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/more-dark.svg">
+    <img src="./assets/projects/more-light.svg" width="100%" alt="More projects. Web3 Personal Site: Next.js site with AI chat, light and dark theme, multi-language UI and charts (public repo). SMM Agent: Telegram bot that orders social growth services from SMM panels. PumpBot: Solana token bot with RugCheck and GoPlus safety checks, paper mode, take-profit ladder and trailing stop. Media Downloader: Kotlin and Jetpack Compose Android app. Video Cutter Pro: Python, PySide6 and FFmpeg Windows app. On GitHub now: PostPilot, mahfuzxallum-web3, mahfuz-web3, starlight.">
   </picture>
 </a>
 
 <div align="center">
 <sub>
-<a href="https://github.com/mahfuzallum/PostPilot">PostPilot</a> &nbsp;·&nbsp;
 <a href="https://github.com/mahfuzallum/mahfuzxallum-web3">mahfuzxallum-web3</a> &nbsp;·&nbsp;
 <a href="https://github.com/mahfuzallum/mahfuz-web3">mahfuz-web3</a> &nbsp;·&nbsp;
-<a href="https://github.com/mahfuzallum/starlight">starlight</a> (Astro Starlight docs site)
+<a href="https://github.com/mahfuzallum/starlight">starlight</a> &nbsp;·&nbsp;
+<a href="https://github.com/mahfuzallum?tab=repositories">all repositories</a>
 </sub>
 </div>
 
@@ -111,5 +120,5 @@ I'm **Mahfuz Allum**, a Web3 marketing manager, KOL and ambassador working with 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <img src="./assets/footer-light.svg" width="100%" alt="gm, thanks for stopping by. t.me/mahfuzallum, x.com/mahfuzxallum, github.com/mahfuzallum">
+  <img src="./assets/footer-light.svg" width="100%" alt="gm, thanks for stopping by. x.com/mahfuzxallum, t.me/mahfuzallum, t.me/mahfuzxallum, github.com/mahfuzallum">
 </picture>
